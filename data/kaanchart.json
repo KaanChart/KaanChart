@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-09 11:00",
-  "price": 48567.25,
+  "updated_utc": "2026-12-10 14:00",
+  "price": 48251.86,
   "candle_source": "Binance",
   "structure": {
     "trend": 1,
-    "last_swing_high": 47888.26,
-    "last_swing_low": 46830.64,
+    "last_swing_high": 51100.24,
+    "last_swing_low": 47505.4,
     "last_event": {
       "type": "CHoCH",
       "dir": "up",
@@ -15,30 +15,30 @@
   "liquidity_walls": {
     "bids": [
       {
-        "price": 48200,
-        "usd": 47532451.76672026
+        "price": 48000,
+        "usd": 74351252.22269303
       },
       {
-        "price": 48300,
-        "usd": 46366931.23114483
+        "price": 47900,
+        "usd": 52704048.128382586
       },
       {
-        "price": 48100,
-        "usd": 31615531.919685103
+        "price": 47800,
+        "usd": 43340772.97027214
       }
     ],
     "asks": [
       {
-        "price": 49200,
-        "usd": 57194174.65390499
+        "price": 48500,
+        "usd": 71603171.03748903
       },
       {
-        "price": 50000,
-        "usd": 36467129.94379895
+        "price": 48600,
+        "usd": 53032387.99740447
       },
       {
-        "price": 49400,
-        "usd": 36063910.28115962
+        "price": 48700,
+        "usd": 25070246.79013191
       }
     ],
     "books": [
@@ -49,29 +49,29 @@
       "Gate perp"
     ]
   },
-  "okx_long_short_accounts": 1.78,
+  "okx_long_short_accounts": 2.02,
   "derivatives": null,
-  "price_change_24h_pct": 1.4460377617025788,
+  "price_change_24h_pct": -4.596247109328289,
   "fib": {
-    "leg": "dn",
-    "high": 52762.34,
-    "low": 40832.87,
+    "leg": "up",
+    "high": 51100.24,
+    "low": 41987.84,
     "levels": [
       {
         "ratio": 0.382,
-        "price": 45389.93
+        "price": 47619.3
       },
       {
         "ratio": 0.5,
-        "price": 46797.6
+        "price": 46544.04
       },
       {
         "ratio": 0.618,
-        "price": 48205.28
+        "price": 45468.78
       },
       {
         "ratio": 0.786,
-        "price": 50209.43
+        "price": 43937.89
       }
     ]
   },
@@ -85,17 +85,17 @@
     {
       "indicator": "Long/Short (OKX)",
       "state": "متوازن",
-      "detail": "1.78"
+      "detail": "2.02"
     },
     {
       "indicator": "جدران الأوامر",
       "state": "متقاربة",
-      "detail": "شراء 48,200 (48M$) · بيع 49,200 (57M$)"
+      "detail": "شراء 48,000 (74M$) · بيع 48,500 (72M$)"
     }
   ],
   "levels": [
-    "إغلاق ساعة فوق 47,888 يكسر آخر قمة",
-    "إغلاق ساعة تحت 46,831 يكسر آخر قاع"
+    "إغلاق ساعة فوق 51,100 يكسر آخر قمة",
+    "إغلاق ساعة تحت 47,505 يكسر آخر قاع"
   ],
   "note": "Indicator reading, not financial advice."
 }
