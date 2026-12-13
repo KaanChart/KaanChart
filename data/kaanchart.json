@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-12 14:00",
-  "price": 48121.46,
+  "updated_utc": "2026-12-13 13:00",
+  "price": 47720.49,
   "candle_source": "Binance",
   "structure": {
     "trend": 1,
-    "last_swing_high": 47066.84,
-    "last_swing_low": 46407.29,
+    "last_swing_high": 48745.12,
+    "last_swing_low": 47405.13,
     "last_event": {
       "type": "CHoCH",
       "dir": "up",
-      "level": 47066.84
+      "level": 48165.78
     }
   },
   "liquidity_walls": {
     "bids": [
       {
-        "price": 47900,
-        "usd": 88447800.02830316
+        "price": 47400,
+        "usd": 72451890.63250348
       },
       {
-        "price": 47800,
-        "usd": 73317127.41496834
+        "price": 47500,
+        "usd": 68224931.41928354
       },
       {
-        "price": 47700,
-        "usd": 48755335.14998934
+        "price": 47300,
+        "usd": 33474666.423150975
       }
     ],
     "asks": [
       {
-        "price": 48400,
-        "usd": 92207972.17046356
+        "price": 48000,
+        "usd": 58061303.29066102
       },
       {
-        "price": 48500,
-        "usd": 46212155.37003984
+        "price": 48100,
+        "usd": 36769774.15585301
       },
       {
-        "price": 48600,
-        "usd": 28101877.23824414
+        "price": 48200,
+        "usd": 30218334.85901078
       }
     ],
     "books": [
@@ -49,9 +49,9 @@
       "Gate perp"
     ]
   },
-  "okx_long_short_accounts": 2.25,
+  "okx_long_short_accounts": 2.11,
   "derivatives": null,
-  "price_change_24h_pct": 5.249038089722302,
+  "price_change_24h_pct": -0.2699288291554969,
   "fib": {
     "leg": "dn",
     "high": 51100.24,
@@ -75,27 +75,27 @@
       }
     ]
   },
-  "last_break_volume_x_avg20": 1.081498658880006,
+  "last_break_volume_x_avg20": 1.9939753346167604,
   "reading": [
     {
       "indicator": "الهيكل",
       "state": "صاعد",
-      "detail": "آخر إشارة CHoCH صاعد عند 47,067"
+      "detail": "آخر إشارة CHoCH صاعد عند 48,166"
     },
     {
       "indicator": "Long/Short (OKX)",
       "state": "متوازن",
-      "detail": "2.25"
+      "detail": "2.11"
     },
     {
       "indicator": "جدران الأوامر",
       "state": "شراء أثقل",
-      "detail": "شراء 47,900 (88M$) · بيع 48,400 (92M$)"
+      "detail": "شراء 47,400 (72M$) · بيع 48,000 (58M$)"
     }
   ],
   "levels": [
-    "إغلاق ساعة فوق 47,067 يكسر آخر قمة",
-    "إغلاق ساعة تحت 46,407 يكسر آخر قاع"
+    "إغلاق ساعة فوق 48,745 يكسر آخر قمة",
+    "إغلاق ساعة تحت 47,405 يكسر آخر قاع"
   ],
   "note": "Indicator reading, not financial advice."
 }
