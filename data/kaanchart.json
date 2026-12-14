@@ -1,44 +1,44 @@
 {
-  "updated_utc": "2026-12-13 13:00",
-  "price": 47720.49,
+  "updated_utc": "2026-12-14 13:00",
+  "price": 47006.64,
   "candle_source": "Binance",
   "structure": {
-    "trend": 1,
-    "last_swing_high": 48745.12,
-    "last_swing_low": 47405.13,
+    "trend": -1,
+    "last_swing_high": 48164.16,
+    "last_swing_low": 47127.43,
     "last_event": {
-      "type": "CHoCH",
-      "dir": "up",
-      "level": 48165.78
+      "type": "BOS",
+      "dir": "dn",
+      "level": 47127.43
     }
   },
   "liquidity_walls": {
     "bids": [
       {
-        "price": 47400,
-        "usd": 72451890.63250348
+        "price": 46800,
+        "usd": 87649208.76706024
       },
       {
-        "price": 47500,
-        "usd": 68224931.41928354
+        "price": 46600,
+        "usd": 73149327.7714936
       },
       {
-        "price": 47300,
-        "usd": 33474666.423150975
+        "price": 46700,
+        "usd": 63068294.32083509
       }
     ],
     "asks": [
       {
-        "price": 48000,
-        "usd": 58061303.29066102
+        "price": 47200,
+        "usd": 60840659.556134894
       },
       {
-        "price": 48100,
-        "usd": 36769774.15585301
+        "price": 47300,
+        "usd": 55420868.93477808
       },
       {
-        "price": 48200,
-        "usd": 30218334.85901078
+        "price": 47400,
+        "usd": 35918219.915509135
       }
     ],
     "books": [
@@ -49,9 +49,9 @@
       "Gate perp"
     ]
   },
-  "okx_long_short_accounts": 2.11,
+  "okx_long_short_accounts": 2.19,
   "derivatives": null,
-  "price_change_24h_pct": -0.2699288291554969,
+  "price_change_24h_pct": -1.8317282651689304,
   "fib": {
     "leg": "dn",
     "high": 51100.24,
@@ -75,27 +75,27 @@
       }
     ]
   },
-  "last_break_volume_x_avg20": 1.9939753346167604,
+  "last_break_volume_x_avg20": 1.7224727901572945,
   "reading": [
     {
       "indicator": "الهيكل",
-      "state": "صاعد",
-      "detail": "آخر إشارة CHoCH صاعد عند 48,166"
+      "state": "هابط",
+      "detail": "آخر إشارة BOS هابط عند 47,127"
     },
     {
       "indicator": "Long/Short (OKX)",
       "state": "متوازن",
-      "detail": "2.11"
+      "detail": "2.19"
     },
     {
       "indicator": "جدران الأوامر",
       "state": "شراء أثقل",
-      "detail": "شراء 47,400 (72M$) · بيع 48,000 (58M$)"
+      "detail": "شراء 46,800 (88M$) · بيع 47,200 (61M$)"
     }
   ],
   "levels": [
-    "إغلاق ساعة فوق 48,745 يكسر آخر قمة",
-    "إغلاق ساعة تحت 47,405 يكسر آخر قاع"
+    "إغلاق ساعة فوق 48,164 يكسر آخر قمة",
+    "إغلاق ساعة تحت 47,127 يكسر آخر قاع"
   ],
   "note": "Indicator reading, not financial advice."
 }
