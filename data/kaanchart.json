@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-14 13:00",
-  "price": 47006.64,
+  "updated_utc": "2026-12-15 19:00",
+  "price": 45691.92,
   "candle_source": "Binance",
   "structure": {
     "trend": -1,
-    "last_swing_high": 48164.16,
-    "last_swing_low": 47127.43,
+    "last_swing_high": 46185.45,
+    "last_swing_low": 44641.0,
     "last_event": {
       "type": "BOS",
       "dir": "dn",
@@ -15,30 +15,30 @@
   "liquidity_walls": {
     "bids": [
       {
-        "price": 46800,
-        "usd": 87649208.76706024
+        "price": 45500,
+        "usd": 84186898.91431421
       },
       {
-        "price": 46600,
-        "usd": 73149327.7714936
+        "price": 45400,
+        "usd": 73476668.71516976
       },
       {
-        "price": 46700,
-        "usd": 63068294.32083509
+        "price": 45300,
+        "usd": 42110409.75603912
       }
     ],
     "asks": [
       {
-        "price": 47200,
-        "usd": 60840659.556134894
+        "price": 46000,
+        "usd": 77911045.67012824
       },
       {
-        "price": 47300,
-        "usd": 55420868.93477808
+        "price": 45900,
+        "usd": 58539258.86540466
       },
       {
-        "price": 47400,
-        "usd": 35918219.915509135
+        "price": 46100,
+        "usd": 46410395.067928545
       }
     ],
     "books": [
@@ -49,29 +49,29 @@
       "Gate perp"
     ]
   },
-  "okx_long_short_accounts": 2.19,
+  "okx_long_short_accounts": 2.45,
   "derivatives": null,
-  "price_change_24h_pct": -1.8317282651689304,
+  "price_change_24h_pct": -2.385046077278574,
   "fib": {
     "leg": "dn",
-    "high": 51100.24,
-    "low": 45649.23,
+    "high": 48745.12,
+    "low": 43675.0,
     "levels": [
       {
         "ratio": 0.382,
-        "price": 47731.52
+        "price": 45611.79
       },
       {
         "ratio": 0.5,
-        "price": 48374.74
+        "price": 46210.06
       },
       {
         "ratio": 0.618,
-        "price": 49017.95
+        "price": 46808.33
       },
       {
         "ratio": 0.786,
-        "price": 49933.72
+        "price": 47660.11
       }
     ]
   },
@@ -85,17 +85,17 @@
     {
       "indicator": "Long/Short (OKX)",
       "state": "متوازن",
-      "detail": "2.19"
+      "detail": "2.45"
     },
     {
       "indicator": "جدران الأوامر",
-      "state": "شراء أثقل",
-      "detail": "شراء 46,800 (88M$) · بيع 47,200 (61M$)"
+      "state": "متقاربة",
+      "detail": "شراء 45,500 (84M$) · بيع 46,000 (78M$)"
     }
   ],
   "levels": [
-    "إغلاق ساعة فوق 48,164 يكسر آخر قمة",
-    "إغلاق ساعة تحت 47,127 يكسر آخر قاع"
+    "إغلاق ساعة فوق 46,185 يكسر آخر قمة",
+    "إغلاق ساعة تحت 44,641 يكسر آخر قاع"
   ],
   "note": "Indicator reading, not financial advice."
 }
